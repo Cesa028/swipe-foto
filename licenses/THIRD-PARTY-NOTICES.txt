@@ -1,0 +1,43 @@
+SwipeFoto — componenti di terze parti / Third-party components
+=====================================================================
+
+SwipeFoto è distribuito con licenza MIT (vedi LICENSE.txt).
+Il programma include i seguenti componenti, ciascuno con la propria licenza.
+SwipeFoto is MIT-licensed (see LICENSE.txt). It bundles the following
+components, each under its own license.
+
+1) Qt 6 / PySide6 / Shiboken 6.12.0 — GNU LGPL v3
+   Vedi LGPL-3.0.txt e GPL-3.0.txt. https://www.qt.io
+   Sorgenti / sources: https://download.qt.io/official_releases/
+   Le librerie sono DLL separate nella cartella _internal e si possono sostituire;
+   i sorgenti dell'applicazione sono nella cartella "source".
+   Libraries are separate, replaceable DLLs; the application source is in "source".
+
+2) libheif 1.23.0 e libde265 1.1.1 — GNU LGPL v3 (solo lettura HEIC / decode only)
+   https://github.com/strukturag/libheif
+   https://github.com/strukturag/libde265
+   Distribuite dentro pi-heif; vedi pi-heif-LICENSES_bundled.txt.
+
+3) pi-heif 1.4.0 — BSD-3-Clause — vedi pi-heif-LICENSE.txt
+   https://github.com/bigcat88/pillow_heif
+
+4) Pillow 13.0.0 — MIT-CMU. Vedi pillow-LICENSE.txt, che include anche le
+   licenze delle librerie incorporate (libjpeg-turbo, libtiff, libwebp,
+   libavif, dav1d, OpenJPEG, zlib, Little CMS, FreeType e altre).
+   https://python-pillow.org
+
+5) Python 3.12 — Python Software Foundation License — vedi Python-LICENSE.txt
+
+6) Icone Lucide (adattate / adapted) — ISC License
+   https://lucide.dev
+   Copyright (c) Lucide Contributors. Permission to use, copy, modify, and/or
+   distribute this software for any purpose with or without fee is hereby granted,
+   provided that the above copyright notice and this permission notice appear in
+   all copies. THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL
+   WARRANTIES WITH REGARD TO THIS SOFTWARE.
+
+7) PyInstaller bootloader — GPL v2 con eccezione che permette di distribuire
+   programmi con qualsiasi licenza / with an exception allowing any license.
+   https://pyinstaller.org
+
+8) Microsoft Visual C++ Runtime — file ridistribuibili Microsoft.
